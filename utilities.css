@@ -1,0 +1,5 @@
+/* small helper classes (optional) */
+.hidden{display:none !important}
+.center{text-align:center}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace}
+.small{font-size:12px}
